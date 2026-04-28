@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Mostrar ids disponibles -->
+    <p class="titulo">id disponibles</p>
+    <ul class= "id__disponibles">
+
+    </ul>
+
+    <!-- buscar ids disponibles -->
+    <form action="" class="formulario__buscar">
+
+        <label for="">Ingrese el id del usuario a modificar</label>
+        <input type="text" class="id">
+
+        <button>buscar id</button>
+    </form>
+
+
+    <div class="modificar">
+        <div class="formato__agregar">
+            <label for="">Ingrese la tarea a agregar:</label>
+            <input type="text" class="Agregar__tarea">
+            <button class="agregar__tareas">Aplicar Cambios</button>
+        </div>
+
+        <div class="formato__modificar">
+
+            <label for="">Ingrese el id de la tarea a modificar:</label>
+            <input type="text" class="Modificacion__tareaid">
+
+            <label for="">Ingrese la modificacion:</label>
+            <input type="text" class="Modificacion__tarea">
+            <button class="modificar__tareas">Aplicar Cambios</button>
+        </div>
+
+        <div class="formato__eliminar">
+            <label for="">Ingrese el id de la tarea a eliminar:</label>
+            <input type="text" class="eliminacion__tarea">
+            <button class="eliminar__tareas">Aplicar Cambios</button>
+        </div>
+    </div>
+
+
+    <div class="contenedor__tareas">
+        
+    </div>
+
+
+    <script src="app.js" type="module"></script>
+</body>
+</html>
